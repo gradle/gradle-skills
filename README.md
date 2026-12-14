@@ -14,7 +14,7 @@ Audits a build against the [official Gradle best practices](https://docs.gradle.
 
 It reads build scripts, settings files, `gradle.properties`, the wrapper config, the version catalog, and the plugin code under `buildSrc/` and `build-logic/`. Every finding links to the practice it came from.
 
-[Benchmark results](evals/gradle-best-practices/gradle-best-practices-1.0.0.md) across several models and agents.
+[Benchmark results](evals/gradle-best-practices/gradle-best-practices-1.0.1.md) across several models and agents ([earlier versions](evals/gradle-best-practices)).
 
 Try:
 
@@ -30,7 +30,7 @@ Ask *how* to upgrade and you get the commands, not a changed working tree.
 
 It upgrades a wrapper that already exists. It won't add one to a build that has none, and it won't edit your build scripts.
 
-[Benchmark results](evals/gradle-wrapper-upgrade/gradle-wrapper-upgrade-1.0.0.md) across several models and agents.
+[Benchmark results](evals/gradle-wrapper-upgrade/gradle-wrapper-upgrade-1.1.0.md) across several models and agents ([earlier versions](evals/gradle-wrapper-upgrade)).
 
 Try:
 
