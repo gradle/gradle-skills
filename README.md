@@ -14,6 +14,8 @@ Audits a build against the [official Gradle best practices](https://docs.gradle.
 
 It reads build scripts, settings files, `gradle.properties`, the wrapper config, the version catalog, and the plugin code under `buildSrc/` and `build-logic/`. Every finding links to the practice it came from.
 
+If a comment in your build says why some code can't follow a practice — a missing public API, an incompatible plugin, a Gradle bug — the audit lists it as acknowledged, quoting the comment, and leaves it alone instead of reporting it.
+
 [Benchmark results](evals/gradle-best-practices/gradle-best-practices-1.0.0.md) across several models and agents.
 
 Try:
